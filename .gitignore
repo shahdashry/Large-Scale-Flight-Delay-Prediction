@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+
+# Project data
+data/raw/*
+!data/raw/.gitkeep
+
+# Temporary model and data files
+*.csv
+*.parquet
+*.pkl
+*.tmp
+
+# Local environment files
+.DS_Store
