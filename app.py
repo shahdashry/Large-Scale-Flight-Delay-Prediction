@@ -80,8 +80,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Model path
-MODEL_PATH = Path(__file__).parent / "flight_delay_model.joblib"
-
+MODEL_PATH = Path(__file__).parent / "models" / "flight_delay_model.joblib"
 # Load trained model
 @st.cache_resource
 def load_model():
